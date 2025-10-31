@@ -267,7 +267,7 @@ int main() {
 
 ```
 > Output
-> ![Screenshot bagian x](output/ssunguided1.png)
+> ![Screenshot bagian x](ssunguided1modul1.png)
 Program C++ ini berfungsi untuk menghitung hasil penjumlahan, pengurangan, perkalian, dan pembagian dari dua angka yang dimasukkan pengguna. Variabel a dan b menyimpan input angka, lalu hasil operasi ditampilkan dengan dua angka di belakang koma menggunakan setprecision(2). Sebelum melakukan pembagian, program memeriksa apakah nilai b bernilai nol untuk menghindari kesalahan. Jika nol, akan muncul pesan error; jika tidak, hasil pembagian ditampilkan. Program diakhiri dengan return 0; sebagai tanda eksekusi berhasil.
 
 
@@ -333,7 +333,7 @@ int main() {
 
 ```
 > Output
-> ![Screenshot bagian x](output/ssunguided2.png)
+> ![Screenshot bagian x](ssunguided2modul1.png)
 Program ini mengubah angka dari 0 hingga 100 menjadi bentuk tulisan dalam bahasa Indonesia. Data kata-kata disimpan dalam dua vektor: satu untuk angka belasan (kata_belasan) dan satu untuk puluhan (kata_puluhan). Fungsi ubahAngkaKeKalimat() menentukan apakah angka termasuk belasan, puluhan, atau seratus, lalu menghasilkan teks yang sesuai. Di main(), program meminta input angka dari pengguna, memvalidasinya, lalu menampilkan hasil konversinya di layar.
 ### Soal 3
 ```go
@@ -389,7 +389,7 @@ int main() {
 
 ```
 > Output
-> ![Screenshot bagian x](output/ssunguided3.png)
+> ![Screenshot bagian x](ssunguided3modul1.png)
 Program ini menampilkan pola cermin angka dengan simbol * di tengah berdasarkan input angka dari pengguna. Fungsi polaCermin() mencetak angka menurun di sisi kiri dan angka menaik di sisi kanan dengan spasi di antaranya, membentuk pola simetris seperti cermin. Setelah semua baris selesai, program menampilkan satu bintang di bagian bawah tengah sebagai penutup pola.
 
 ## Referensi
